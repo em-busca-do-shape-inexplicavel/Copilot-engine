@@ -1,0 +1,6 @@
+# Força quebra de linha LF (Linux) em todos os arquivos de texto,
+# independente do core.autocrlf da máquina — evita quebrar scripts no Docker.
+* text=auto eol=lf
+*.parquet binary
+*.pdf binary
+*.png binary

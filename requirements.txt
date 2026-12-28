@@ -1,0 +1,28 @@
+# --- Etapa 1: triagem + tracking ---
+pandas<3  # evidently ainda não suporta pandas 3
+scikit-learn
+xgboost
+mlflow
+joblib
+
+# --- API ---
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+
+# --- Etapa 2: RAG ---
+langchain
+langchain-community
+langchain-text-splitters
+langchain-google-genai
+pypdf
+faiss-cpu
+
+# --- Etapa 3: drift ---
+evidently
+
+# --- Dev ---
+pytest
+httpx
+jupyter
