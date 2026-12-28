@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Segredos — NUNCA versionar chaves de API
+.env
+
+# Dados e artefatos (grandes / regeráveis)
+data/raw/*
+data/processed/*
+!data/**/.gitkeep
+models/*
+!models/.gitkeep
+vectorstore/
+
+# MLflow local
+mlruns/
+mlartifacts/
+mlflow.db
+
+# IDE / SO
+.vscode/
+*:Zone.Identifier
+
+# Enunciado da POSTECH (material do curso, não redistribuir)
+*.pdf
+!docs/manuals/*.pdf
