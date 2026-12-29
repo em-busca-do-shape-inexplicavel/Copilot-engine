@@ -1,10 +1,10 @@
-"""Baixa o dataset de tickets de suporte do Hugging Face.
+"""Download do dataset de tickets de suporte (Hugging Face).
 
-Dataset: Tobi-Bueck/customer-support-tickets (licença CC BY-NC 4.0 — uso acadêmico OK).
+Dataset: Tobi-Bueck/customer-support-tickets (licença CC BY-NC 4.0).
 
-Reprodutibilidade de dados: depois de baixar, conferimos o hash SHA-256 do arquivo.
-Se o autor alterar o dataset no futuro, o hash muda e o script avisa — assim você
-nunca treina, sem perceber, em dados diferentes dos que geraram suas métricas.
+A integridade do arquivo é verificada por hash SHA-256. Divergências em relação ao
+hash esperado interrompem a execução, garantindo que treino e avaliação utilizem
+sempre a mesma versão dos dados.
 
 Uso:
     python -m src.triage.download_data
