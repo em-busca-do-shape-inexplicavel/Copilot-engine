@@ -27,6 +27,7 @@ from sklearn.pipeline import Pipeline
 from sklearn.svm import LinearSVC
 
 from src import config
+from src.triage.preprocessing import clean_text
 
 TFIDF_PARAMS = {"ngram_range": (1, 2), "min_df": 2, "sublinear_tf": True}
 
@@ -36,11 +37,6 @@ CANDIDATES: dict[str, dict] = {
     "linear_svc": {"C": 0.5},
     "complement_nb": {"alpha": 0.3},
 }
-
-
-def clean_text(text: pd.Series) -> pd.Series:
-    """Remove ruído HTML e normaliza espaços."""
-    return text.str.replace("<br>", " ", regex=False).str.replace(r"\s+", " ", regex=True).str.strip()
 
 
 def load_data() -> tuple[pd.Series, pd.Series]:
