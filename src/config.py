@@ -20,6 +20,11 @@ REPORTS_DIR = ROOT / "reports"
 MLFLOW_TRACKING_URI = os.getenv("MLFLOW_TRACKING_URI", "http://localhost:5000")
 MLFLOW_EXPERIMENT = "triagem-tickets"
 REGISTERED_MODEL_NAME = "triage-classifier"
+MODEL_VERSION = os.getenv("MODEL_VERSION", "").strip()
+MODEL_PATH = os.getenv("MODEL_PATH", "").strip()
+MAX_TEXT_LENGTH = int(os.getenv("MAX_TEXT_LENGTH", "1000"))
+if MAX_TEXT_LENGTH < 1:
+    raise ValueError("MAX_TEXT_LENGTH deve ser positivo")
 
 # Variável-alvo: filas originais -> macro-categorias (ver notebooks/01_eda.ipynb, seção 10)
 QUEUE_TO_CATEGORY = {
